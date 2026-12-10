@@ -27,6 +27,7 @@ Microsoft : [CVE-2026-42834](https://msrc.microsoft.com/update-guide/vulnerabili
 [CVE-2026-122952](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122952)
 [CVE-2026-124089](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124089)
 [CVE-2026-124104](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124104)
+[CVE-2026-83870](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83870)
 
 
 ## CVE of 2025
